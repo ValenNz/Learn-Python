@@ -70,7 +70,7 @@ List bersifat **mutable**, artinya isinya **bisa diubah** setelah dibuat. Ini ad
 
 ## 3. Slicing: Mengambil Sebagian List
 
-**Slicing** mengambil sebagian list dengan format `data[awal:akhir:langkah]`. Indeks awal **termasuk**, sedangkan akhir **tidak termasuk** — sama seperti aturan `range()`.
+**Slicing** mengambil sebagian list dengan format `data[awal:akhir:langkah]`. Indeks awal **termasuk**, sedangkan akhir **tidak termasuk**  sama seperti aturan `range()`.
 
 ### Contoh:
 ```python
@@ -208,4 +208,4 @@ print(titik[0], len(titik))
 
 ---
 
-*Jika ada kendala, jangan ragu untuk bertanya saat sesi praktikum berlangsung. Dan ingat — list adalah fondasi dari struktur data yang lebih kompleks seperti dictionary dan object!* 💪
+*Jika ada kendala, jangan ragu untuk bertanya saat sesi praktikum berlangsung. Dan ingat  list adalah fondasi dari struktur data yang lebih kompleks seperti dictionary dan object!* 💪
