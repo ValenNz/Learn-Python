@@ -1,8 +1,8 @@
-# 🐍 Modul Praktikum 3: Pola Perulangan — Penelusuran, Penanda, dan Pengolahan Data
+# 🐍 Modul Praktikum 3: Pola Perulangan  Penelusuran, Penanda, dan Pengolahan Data
 
 <div align="center">
 
-> *"Menulis kode tanpa pola adalah seperti memasak tanpa resep — kamu bisa selesai, tapi hasilnya tidak pernah konsisten.*  
+> *"Menulis kode tanpa pola adalah seperti memasak tanpa resep  kamu bisa selesai, tapi hasilnya tidak pernah konsisten.*  
 > *Kuasai 4 pola dasar perulangan, dan kamu bisa menyelesaikan hampir semua masalah pengolahan data."*
 
 </div>
@@ -69,7 +69,7 @@ Kesalahan paling umum: perulangan berhenti **satu putaran terlalu cepat atau ter
 | `i = 1; while i < 5` | 1, 2, 3, 4 | ❌ Batas atas terlewat |
 | `i = 0; while i <= 5` | 0, 1, 2, 3, 4, 5 | ❌ Satu putaran berlebih di awal |
 
-> 💡 **Tips:** Uji setiap perulangan pada **kondisi batas** — yaitu ketika jumlah putarannya **nol** dan ketika jumlah putarannya **satu**.
+> 💡 **Tips:** Uji setiap perulangan pada **kondisi batas**  yaitu ketika jumlah putarannya **nol** dan ketika jumlah putarannya **satu**.
 
 ---
 
@@ -143,7 +143,7 @@ Jika satu soal memuat beberapa pola, ikuti urutan ini:
 
 3. **❌ Sentinel Ikut Terproses**
    - **Penyebab:** Membaca input di awal blok `while` alih-alih di akhir.
-   - **Solusi:** Ingat pola "baca dua kali" — sekali sebelum `while`, sekali di akhir blok.
+   - **Solusi:** Ingat pola "baca dua kali"  sekali sebelum `while`, sekali di akhir blok.
 
 4. **❌ Off-by-One Error**
    - **Penyebab:** Bingung antara `<` dan `<=` pada kondisi `while`.
