@@ -131,5 +131,6 @@ Sebagai asprak, saya sering melihat mahasiswa melakukan kesalahan umum berikut. 
 ---
 
 **Selamat belajar dan selamat ngoding! 🚀**  
-*Jika ada kendala, jangan ragu untuk bertanya saat sesi praktikum berlangsung.*
+*"Hidup ini seperti struktur if-else: kamu membuat pilihan, dan konsekuensinya akan berjalan. Pastikan kondisimu benar, beri indentasi yang rapi, dan jangan lupa bahwa setiap error adalah bagian dari proses belajar."
+*
 ```
