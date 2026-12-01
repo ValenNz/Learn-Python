@@ -121,7 +121,7 @@ Jika satu soal memuat beberapa pola, ikuti urutan ini:
 
 ---
 
-## 6. 💡 Tips & Common Errors dari Asprak
+## 5. 💡 Tips & Common Errors dari Asprak
 
 1. **❌ Inisialisasi Nilai Ekstrem dengan `0`**
    - **Penyebab:** Memulai `tertinggi = 0` padahal semua data negatif, atau `terendah = 0` padahal semua data positif.
