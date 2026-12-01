@@ -3,7 +3,7 @@
 
 <div align="center">
 
-###  ** Pengigat Hari Ini **
+###  **Pengigat Hari Ini**
 
 > *"Hidup ini seperti struktur `if-else`:*  
 > *kamu membuat pilihan, dan konsekuensinya akan berjalan.*  
