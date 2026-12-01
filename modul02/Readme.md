@@ -82,7 +82,7 @@ Dua perintah khusus ini mengubah alur perulangan dari dalam blok:
 
 ---
 
-## 6. 💡 Tips & Common Errors dari Asprak
+## 4. 💡 Tips & Common Errors dari Asprak
 
 1. **`IndentationError` pada Nested If/Loop**
    - **Penyebab:** Lupa menambahkan spasi (indentasi) saat masuk ke blok `if` dalam atau blok perulangan.
