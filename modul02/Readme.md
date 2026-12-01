@@ -3,7 +3,7 @@
 
 <div align="center">
 
-###  ** Pengigat Hari Ini **
+###  **Pengigat Hari Ini**
 
 > *"Hidup adalah perulangan: setiap hari kamu mengulang langkah yang sama,*  
 > *hanya dengan nilai yang berbeda.*  
