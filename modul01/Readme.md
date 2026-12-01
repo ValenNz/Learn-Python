@@ -133,4 +133,3 @@ Sebagai asprak, saya sering melihat mahasiswa melakukan kesalahan umum berikut. 
 **Selamat belajar dan selamat ngoding! 🚀**  
 *"Hidup ini seperti struktur if-else: kamu membuat pilihan, dan konsekuensinya akan berjalan. Pastikan kondisimu benar, beri indentasi yang rapi, dan jangan lupa bahwa setiap error adalah bagian dari proses belajar."
 *
-```
