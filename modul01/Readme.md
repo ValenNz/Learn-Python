@@ -3,7 +3,7 @@
 
 <div align="center">
 
-### 🎓 **Selamat belajar dan selamat ngoding!** 🚀
+###  ** Pengigat Hari Ini **
 
 > *"Hidup ini seperti struktur `if-else`:*  
 > *kamu membuat pilihan, dan konsekuensinya akan berjalan.*  
