@@ -123,7 +123,7 @@ else:
 
 ---
 
-## 8. 💡 Tips & Common Errors dari Asprak
+## 6. 💡 Tips & Common Errors dari Asprak
 Sebagai asprak, saya sering melihat mahasiswa melakukan kesalahan umum berikut. Hindari hal-hal ini ya!
 
 1. **`IndentationError: expected an indented block`**
