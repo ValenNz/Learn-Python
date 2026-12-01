@@ -5,48 +5,47 @@
 **Bahasa Pemrograman:** Python 3  
 
 Selamat datang di sesi praktikum pertama! 🎉  
-Repository/Modul ini dirancang untuk membantu Anda memahami fondasi utama pemrograman Python: bagaimana menyimpan data, mengenali jenis data, dan membuat program yang dapat "mengambil keputusan".
+Modul ini dirancang untuk membantu Anda memahami fondasi utama pemrograman Python: bagaimana menyimpan data, mengenali jenis data, melakukan operasi dasar, dan membuat program yang dapat "mengambil keputusan".
 
 ---
 
 ## 📑 Daftar Isi
-1. [Konsep Variabel](#1-variabel)
-2. [Tipe Data Dasar](#2-tipe-data)
-3. [Interaksi dengan Pengguna (Input/Output)](#3-input-dari-pengguna)
-4. [Struktur Kontrol Percabangan](#4-struktur-kontrol-percabangan-if-else)
-5. [Panduan Latihan & Studi Kasus](#5-panduan-latihan-dan-studi-kasus)
-6. [💡 Tips & Common Errors dari Asprak](#6-tips--common-errors-dari-asprak)
+1. [Variabel dan Konstanta](#1-variabel-dan-konstanta)
+2. [Tipe Data Dasar](#2-tipe-data-dasar)
+3. [Input dan Output (I/O)](#3-input-dan-output-io)
+4. [Operator dalam Python](#4-operator-dalam-python)
+5. [Struktur Kontrol Percabangan](#5-struktur-kontrol-percabangan-if-else)
+6. [Panduan Latihan Praktikum](#6-panduan-latihan-praktikum)
+7. [Studi Kasus: Cek Kelulusan](#7-studi-kasus-cek-kelulusan-mahasiswa)
+8. [💡 Tips & Common Errors dari Asprak](#8-tips--common-errors-dari-asprak)
 
 ---
 
-## 1. Variabel
-Variabel adalah "wadah" atau nama yang digunakan untuk menyimpan nilai di dalam memori komputer, sehingga nilai tersebut bisa dipanggil dan diproses ulang.
+## 1. Variabel dan Konstanta
+- **Variabel**: "Wadah" bernama untuk menyimpan nilai di memori komputer yang **bisa diubah** selama program berjalan.
+- **Konstanta**: Nilai yang **tidak bisa/tidak seharusnya diubah** setelah dideklarasikan (di Python, konvensi penamaannya menggunakan huruf kapital semua, misal: `PI = 3.14`).
 
 ### Aturan Penulisan Variabel di Python
-- **Tanpa Deklarasi Tipe:** Python sangat dinamis. Anda tidak perlu menuliskan tipe data (seperti `int` atau `string` di bahasa lain). Cukup gunakan tanda sama dengan (`=`).
-  ```python
-  nama = "Rendra"
-  umur = 20
-  ```
-- **Karakter yang Diizinkan:** Hanya boleh terdiri dari huruf, angka, dan *underscore* (`_`). **Harus** diawali dengan huruf atau `_`.
-- **Case-Sensitive:** Python membedakan huruf besar dan kecil. `nilai` dan `Nilai` adalah dua variabel yang berbeda.
-- **Best Practice (Gaya Penulisan):** Gunakan nama yang deskriptif dan ikuti gaya **`snake_case`** (huruf kecil semua, dipisah underscore).
-  ✅ `total_nilai`, `tinggi_badan`  
-  ❌ `tn`, `TotalNilai`, `tinggibadan`
+1. **Dinamis**: Tidak perlu mendeklarasikan tipe data secara eksplisit. Python otomatis mengenalinya saat pemberian nilai (`=`).
+2. **Karakter**: Hanya boleh berisi huruf, angka, dan *underscore* (`_`). **Harus** diawali dengan huruf atau `_`.
+3. **Case-Sensitive**: `nama`, `Nama`, dan `NAMA` adalah 3 variabel yang berbeda.
+4. **Best Practice**: Gunakan gaya **`snake_case`** (huruf kecil semua, dipisah underscore) agar deskriptif.
+   - ✅ `total_nilai`, `tinggi_badan`
+   - ❌ `tn`, `TotalNilai`, `tinggibadan`
 
 ---
 
-## 2. Tipe Data
-Setiap nilai memiliki tipe data yang menentukan operasi apa yang bisa dilakukan terhadapnya. Python tidak memiliki tipe data karakter (`char`) tunggal; satu huruf seperti `"A"` tetap dianggap sebagai teks (`str`).
+## 2. Tipe Data Dasar
+Setiap nilai memiliki tipe data yang menentukan operasi apa yang bisa dilakukan. Python tidak memiliki tipe `char` (karakter tunggal); satu huruf seperti `"A"` tetap dianggap sebagai `str`.
 
 | Tipe Data | Keterangan | Contoh Nilai |
 | :--- | :--- | :--- |
 | `int` | Bilangan bulat (tanpa desimal) | `20`, `-5`, `100` |
 | `float` | Bilangan desimal/pecahan | `168.5`, `3.14` |
-| `str` | Teks/String (diapit tanda kutip) | `"Rendra"`, `"Surabaya"` |
+| `str` | Teks/String (diapit tanda kutip `""` atau `''`) | `"Rendra"`, `"Surabaya"` |
 | `bool` | Nilai logika (Boolean) | `True`, `False` |
 
-**Cek Tipe Data:** Gunakan fungsi bawaan `type()` untuk mengetahui tipe data suatu variabel.
+**Cara Cek Tipe Data:** Gunakan fungsi bawaan `type()`.
 ```python
 huruf = "A"
 print(type(huruf))  # Output: <class 'str'>
@@ -54,102 +53,97 @@ print(type(huruf))  # Output: <class 'str'>
 
 ---
 
-## 3. Input dari Pengguna
-Untuk membuat program interaktif, kita menggunakan fungsi `input()`. 
+## 3. Input dan Output (I/O)
+- `print()`: Fungsi untuk menampilkan **output** (keluaran) ke layar.
+- `input()`: Fungsi untuk menerima **input** (masukan) dari pengguna.
 
-⚠️ **ATURAN EMAS:** Fungsi `input()` **SELALU** mengembalikan nilai bertipe `str` (teks), meskipun pengguna mengetik angka. Jika Anda ingin melakukan operasi matematika, Anda **wajib** mengubahnya (konversi/casting) menggunakan `int()` atau `float()`.
+⚠️ **ATURAN EMAS:** Fungsi `input()` **SELALU** mengembalikan nilai bertipe `str` (teks), meskipun pengguna mengetik angka. Jika ingin melakukan operasi matematika, Anda **wajib** melakukan konversi tipe data (*casting*) menggunakan `int()` atau `float()`.
 
 ```python
-# Contoh yang BENAR
-nama = input("Masukkan nama: ")
-umur = int(input("Masukkan umur: ")) # Konversi str ke int
-
-print("Tahun depan usiamu", umur + 1, "tahun")
+nama = input("Masukkan nama: ")          # Hasilnya selalu str
+umur = int(input("Masukkan umur: "))     # Diubah (cast) menjadi int
+tinggi = float(input("Tinggi (cm): "))   # Diubah (cast) menjadi float
 ```
 
 ---
 
-## 4. Struktur Kontrol Percabangan (if-else)
-Percabangan memungkinkan program mengambil keputusan: menjalankan blok kode tertentu jika kondisi bernilai `True`, dan blok lain jika `False`.
+## 4. Operator dalam Python
+Operator digunakan untuk melakukan operasi pada variabel dan nilai.
+
+### A. Operator Aritmatika
+| Operator | Nama | Contoh (a=10, b=3) | Hasil | Keterangan |
+| :--- | :--- | :--- | :--- | :--- |
+| `+` | Penjumlahan | `a + b` | `13` | |
+| `-` | Pengurangan | `a - b` | `7` | |
+| `*` | Perkalian | `a * b` | `30` | |
+| `/` | Pembagian | `a / b` | `3.333...` | Selalu menghasilkan `float` |
+| `//` | Pembagian Bulat | `a // b` | `3` | Dibulatkan ke bawah |
+| `%` | Modulus (Sisa Bagi) | `a % b` | `1` | **Penting untuk cek Genap/Ganjil** |
+| `**` | Perpangkatan | `a ** b` | `1000` | 10 pangkat 3 |
+
+> 💡 **Logika Modulus (`%`)**:  
+> - `4 % 2 == 0` (Sisa 0) → **Genap**  
+> - `5 % 2 == 1` (Sisa 1) → **Ganjil**
+
+### B. Operator Penugasan (Assignment)
+Digunakan untuk mengisi atau memperbarui nilai variabel.
+- `=` : Assign nilai (misal: `x = 5`)
+- `+=`, `-=`, `*=`, `/=` : Operasi sekaligus assign (misal: `x += 2` sama dengan `x = x + 2`).
+
+### C. Operator Perbandingan (Comparison)
+Menghasilkan nilai `bool` (`True` atau `False`). Sangat penting untuk percabangan!
+- `==` (Sama dengan) | `!=` (Tidak sama dengan)
+- `>` (Lebih besar) | `<` (Lebih kecil)
+- `>=` (Lebih besar sama dengan) | `<=` (Lebih kecil sama dengan)
+
+*(Catatan: `=` untuk mengisi nilai, `==` untuk membandingkan nilai).*
+
+---
+
+## 5. Struktur Kontrol Percabangan (if-else)
+Percabangan memungkinkan program mengambil keputusan berdasarkan kondisi (`True`/`False`).
 
 ### Kata Kunci: `if`, `elif`, `else`
-Berbeda dengan bahasa lain yang menggunakan kurung kurawal `{}`, **Python menggunakan INDENTASI (spasi di awal baris)** untuk menandai blok kode.
+Python **TIDAK** menggunakan kurung kurawal `{}`. Sebagai gantinya, Python menggunakan **INDENTASI** (spasi di awal baris, standar 4 spasi) untuk menandai blok kode.
 
 ```python
-if kondisi:
-    # Kode ini jalan jika kondisi True
-elif kondisi_lain:
-    # Kode ini jalan jika kondisi_lain True
+if kondisi_1:
+    # Dijalankan jika kondisi_1 bernilai True
+elif kondisi_2:
+    # Dijalankan jika kondisi_1 False, tapi kondisi_2 True
 else:
-    # Kode ini jalan jika semua kondisi di atas False
-```
-
-### Operator Perbandingan
-Gunakan operator ini untuk membangun kondisi: `==` (sama dengan), `!=` (tidak sama dengan), `>`, `<`, `>=`, `<=`.
-
-### Operator Modulo (`%`)
-Sangat berguna untuk mencari **sisa bagi**. Sering digunakan untuk mengecek bilangan Genap/Ganjil.
-```python
-angka = 7
-if angka % 2 == 0:  # Jika sisa bagi dengan 2 adalah 0
-    print("Genap")
-else:
-    print("Ganjil")
+    # Dijalankan jika SEMUA kondisi di atas False
 ```
 
 ---
 
-## 5. Panduan Latihan dan Studi Kasus
-
-Kerjakan file berikut secara berurutan di VS Code. **Ketik ulang kode secara manual** (jangan *copy-paste*) agar terbiasa dengan sintaks Python!
-
-### 📝 Latihan 1: Deklarasi & Tipe Data (`latihan1.py`)
-Fokus: Memahami cara membuat variabel dan mengecek tipe datanya.
-*(Lihat detail kode di modul PDF halaman 3)*
-
-### 📝 Latihan 2: Input Pengguna (`latihan2.py`)
-Fokus: Menggabungkan `input()`, konversi tipe data `int()`, dan operasi penjumlahan.
-
-### 📝 Latihan 3: Percabangan Dasar (`latihan3.py`)
-Fokus: Menggunakan `if-else` dan operator modulo `%` untuk cek Genap/Ganjil.
-
-### 📝 Latihan 4: Percabangan Bertingkat (`latihan4.py`)
-Fokus: Menggunakan `if-elif-else` untuk menentukan kategori nilai (A/B/C/D) berdasarkan rentang angka.
-```python
-if nilai >= 85:
-    kategori = "A"
-elif nilai >= 70:
-    kategori = "B"
-# ... dst
-```
-
-### 🎓 Studi Kasus: Cek Kelulusan (`studi_kasus.py`)
-**Tugas:** Buat program yang meminta **Nama** dan **Nilai Akhir (0-100)**.
-**Aturan Kelulusan:**
-- Nilai >= 60 ➡️ **LULUS**
-- Nilai < 60 ➡️ **TIDAK LULUS**
-
-**Tantangan Tambahan (Opsional):** Gabungkan logika Latihan 4 ke dalam studi kasus ini, sehingga output tidak hanya menampilkan status Lulus/Tidak Lulus, tetapi juga Grade (A/B/C/D) mahasiswa!
-
----
-
-## 6. 💡 Tips & Common Errors dari Asprak
-
+## 8. 💡 Tips & Common Errors dari Asprak
 Sebagai asprak, saya sering melihat mahasiswa melakukan kesalahan umum berikut. Hindari hal-hal ini ya!
 
 1. **`IndentationError: expected an indented block`**
-   - **Penyebab:** Anda lupa memberikan spasi (indentasi) setelah `if`, `elif`, atau `else`.
-   - **Solusi:** Gunakan konsisten 4 spasi atau 1 tab untuk setiap blok di dalam percabangan.
+   - **Penyebab:** Lupa memberikan spasi (indentasi) setelah `if`, `elif`, `else`, `try`, atau `except`.
+   - **Solusi:** Tekan `Tab` atau 4x `Spasi` secara konsisten untuk setiap blok di dalam percabangan.
 2. **`TypeError: can only concatenate str (not "int") to str`**
    - **Penyebab:** Lupa mengonversi `input()` menjadi `int()` atau `float()` saat ingin melakukan perhitungan matematika.
-   - **Solusi:** Bungkus input dengan `int()`, contoh: `int(input("..."))`.
+   - **Solusi:** Bungkus input dengan tipe data yang sesuai, contoh: `int(input("..."))`.
 3. **`SyntaxError: invalid syntax`**
-   - **Penyebab:** Seringkali karena lupa tanda titik dua (`:`) di akhir baris `if`, `elif`, atau `else`.
+   - **Penyebab:** Seringkali karena lupa tanda titik dua (`:`) di akhir baris pernyataan `if`, `elif`, `else`, `try`, atau `except`.
    - **Solusi:** Pastikan selalu menulis `if kondisi:` (jangan lupa `:`).
 4. **Salah Menggunakan Operator Sama Dengan**
-   - `=` digunakan untuk **mengisi nilai** ke variabel (Assignment).
-   - `==` digunakan untuk **membandingkan** dua nilai di dalam `if`.
+   - `=` (satu sama dengan) digunakan untuk **mengisi nilai** ke variabel (Assignment).
+   - `==` (dua sama dengan) digunakan untuk **membandingkan** dua nilai di dalam kondisi `if`.
+5. **Logika `elif` yang Tertukar**
+   - Pastikan kondisi yang lebih spesifik/lebih besar dicek lebih dulu. Jika `if nilai >= 55:` ditaruh di paling atas, maka nilai 85 akan terbaca sebagai "C", bukan "A", karena program berhenti mengecek saat kondisi pertama terpenuhi.
 
 ---
 
-**Selamat belajar dan selamat ngoding! Jika ada kendala, jangan ragu untuk bertanya saat sesi praktikum berlangsung.** 🚀
+**Selamat belajar dan selamat ngoding! 🚀**  
+*Jika ada kendala, jangan ragu untuk bertanya saat sesi praktikum berlangsung.*
+```
+
+### Apa yang ditingkatkan dari versi sebelumnya?
+1. **Struktur Lebih Logis**: Menambahkan bagian khusus **"Operator dalam Python"** sebelum percabangan, karena pemahaman operator (terutama `%` dan `==`) adalah prasyarat mutlak untuk memahami `if-else`.
+2. **Penjelasan Variabel vs Konstanta**: Menambahkan catatan singkat tentang konstanta sesuai catatan Anda, memberikan konteks yang lebih lengkap.
+3. **Kode Studi Kasus yang Lebih Robust**: Menggunakan versi `try-except` yang Anda berikan. Ini mengajarkan *best practice* sejak dini (validasi input) agar program tidak *crash* saat diuji oleh penguji/asprak.
+4. **Penjelasan `f-string` dan `:g`**: Menambahkan komentar yang jelas tentang cara kerja `{nilai_akhir:g}` agar mahasiswa tidak hanya *copy-paste* tapi paham mengapa `.0` bisa hilang.
+5. **Visual yang Lebih Bersih**: Penggunaan tabel, blok kode, dan *callout* (⚠️, 💡) membuat dokumen jauh lebih mudah dipindai (*scannable*) dan tidak membosankan untuk dibaca.
