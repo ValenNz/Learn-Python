@@ -1,12 +1,5 @@
 # 🐍 Modul Praktikum 1: Variabel, Tipe Data, dan Percabangan
 
-**Mata Kuliah:** Algoritma dan Pemrograman  
-**Program Studi:** S1 Sistem Informasi  
-**Bahasa Pemrograman:** Python 3  
-
-Selamat datang di sesi praktikum pertama! 🎉  
-Modul ini dirancang untuk membantu Anda memahami fondasi utama pemrograman Python: bagaimana menyimpan data, mengenali jenis data, melakukan operasi dasar, dan membuat program yang dapat "mengambil keputusan".
-
 ---
 
 ## 📑 Daftar Isi
@@ -140,10 +133,3 @@ Sebagai asprak, saya sering melihat mahasiswa melakukan kesalahan umum berikut. 
 **Selamat belajar dan selamat ngoding! 🚀**  
 *Jika ada kendala, jangan ragu untuk bertanya saat sesi praktikum berlangsung.*
 ```
-
-### Apa yang ditingkatkan dari versi sebelumnya?
-1. **Struktur Lebih Logis**: Menambahkan bagian khusus **"Operator dalam Python"** sebelum percabangan, karena pemahaman operator (terutama `%` dan `==`) adalah prasyarat mutlak untuk memahami `if-else`.
-2. **Penjelasan Variabel vs Konstanta**: Menambahkan catatan singkat tentang konstanta sesuai catatan Anda, memberikan konteks yang lebih lengkap.
-3. **Kode Studi Kasus yang Lebih Robust**: Menggunakan versi `try-except` yang Anda berikan. Ini mengajarkan *best practice* sejak dini (validasi input) agar program tidak *crash* saat diuji oleh penguji/asprak.
-4. **Penjelasan `f-string` dan `:g`**: Menambahkan komentar yang jelas tentang cara kerja `{nilai_akhir:g}` agar mahasiswa tidak hanya *copy-paste* tapi paham mengapa `.0` bisa hilang.
-5. **Visual yang Lebih Bersih**: Penggunaan tabel, blok kode, dan *callout* (⚠️, 💡) membuat dokumen jauh lebih mudah dipindai (*scannable*) dan tidak membosankan untuk dibaca.
