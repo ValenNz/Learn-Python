@@ -1,4 +1,4 @@
-# 📊 Modul Praktikum 6 : List Dua Dimensi dan Pengurutan
+# 🐍 Modul Praktikum 6 : List Dua Dimensi dan Pengurutan
 
 <div align="center">
 
