@@ -4,7 +4,7 @@
 
 > *"List adalah cara kita mengajarkan komputer untuk mengingat banyak hal sekaligus.*  
 > *Seperti rak buku yang rapi: setiap buku punya tempatnya, dan kita bisa mengambilnya kapan saja*  
-> *dengan menyebut nomor urutnya — atau bahkan nomor dari belakang!"*
+> *dengan menyebut nomor urutnya atau bahkan nomor dari belakang!"*
 
 </div>
 
