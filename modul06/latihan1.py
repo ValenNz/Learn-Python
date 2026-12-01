@@ -3,18 +3,18 @@
 # ==========================================
 
 penjualan = [
-    [12, 8, 15, 10],
-    [9, 14, 11, 7],
+    [12, 8, 15, 10], # baris 0
+    [9, 14, 11, 7], # baris 1
     [13, 6, 12, 16]
 ]
 produk = ["Kopi", "Teh", "Susu", "Roti"]
 
-print("Hari 2, Susu:", penjualan[1][2])
-print("Jumlah hari :", len(penjualan))
-print("Jumlah produk:", len(penjualan[0]))
+print("Hari 2, Susu:", penjualan[1][2]) # 11
+print("Jumlah hari :", len(penjualan)) # 3
+print("Jumlah produk:", len(penjualan[0])) # 4
 
 penjualan[2][1] = 8
-print("Baris 3 setelah koreksi:", penjualan[2])
+print("Baris 3 setelah koreksi:", penjualan[2]) # [13, 8, 12, 16]
 
 print("\nPenjualan per hari:")
 for i in range(len(penjualan)):
