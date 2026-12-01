@@ -1,6 +1,5 @@
 # 📊 Modul Praktikum 6 : List Dua Dimensi dan Pengurutan
 
-
 <div align="center">
 
 > *"List dua dimensi adalah cara kita mengajarkan komputer untuk berpikir dalam tabel —*  
@@ -9,9 +8,6 @@
 > *satu perbandingan pada satu waktu."*
 
 </div>
-
-Selamat datang di sesi praktikum minggu ke-12! 🚀  
-Setelah menguasai list satu dimensi di modul sebelumnya, kini Anda akan belajar **list dua dimensi** (seperti tabel Excel di dalam Python) dan **algoritma pengurutan** — fondasi dari ilmu komputer yang akan Anda gunakan seumur hidup sebagai programmer.
 
 ---
 
