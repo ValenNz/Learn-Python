@@ -1,5 +1,18 @@
 # 🐍 Modul Praktikum 1: Variabel, Tipe Data, dan Percabangan
 
+
+<div align="center">
+
+### 🎓 **Selamat belajar dan selamat ngoding!** 🚀
+
+> *"Hidup ini seperti struktur `if-else`:*  
+> *kamu membuat pilihan, dan konsekuensinya akan berjalan.*  
+> *Pastikan kondisimu benar, beri `indentasi` yang rapi,*  
+> *dan jangan lupa bahwa setiap `error` adalah bagian dari proses belajar."*
+
+</div>
+
+
 ---
 
 ## 📑 Daftar Isi
@@ -129,14 +142,3 @@ Sebagai asprak, saya sering melihat mahasiswa melakukan kesalahan umum berikut. 
    - Pastikan kondisi yang lebih spesifik/lebih besar dicek lebih dulu. Jika `if nilai >= 55:` ditaruh di paling atas, maka nilai 85 akan terbaca sebagai "C", bukan "A", karena program berhenti mengecek saat kondisi pertama terpenuhi.
 
 ---
-
-<div align="center">
-
-### 🎓 **Selamat belajar dan selamat ngoding!** 🚀
-
-> *"Hidup ini seperti struktur `if-else`:*  
-> *kamu membuat pilihan, dan konsekuensinya akan berjalan.*  
-> *Pastikan kondisimu benar, beri `indentasi` yang rapi,*  
-> *dan jangan lupa bahwa setiap `error` adalah bagian dari proses belajar."*
-
-</div>
