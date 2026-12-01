@@ -1,13 +1,4 @@
-Berikut adalah **README.md** lengkap dan terstruktur untuk **Modul Praktikum 9: Fungsi, Parameter, dan Nilai Kembalian**.
-
----
-
-```markdown
-# 🧩 Modul Praktikum 9: Fungsi, Parameter, dan Nilai Kembalian
-
-**Mata Kuliah:** Algoritma dan Pemrograman  
-**Program Studi:** S1 Sistem Informasi  
-**Bahasa Pemrograman:** Python 3  
+# 🧩 Modul Praktikum 4: Fungsi, Parameter, dan Nilai Kembalian
 
 <div align="center">
 
@@ -16,9 +7,6 @@ Berikut adalah **README.md** lengkap dan terstruktur untuk **Modul Praktikum 9: 
 > *dengan bahan (parameter) yang berbeda, menghasilkan hidangan (return) yang tepat."*
 
 </div>
-
-Selamat datang di sesi praktikum kesembilan! 🚀  
-Modul ini adalah **titik balik** dalam perjalanan belajar pemrograman Anda. Setelah 8 modul menulis kode yang berjalan dari atas ke bawah, kini Anda akan belajar cara **memecah program besar menjadi bagian-bagian kecil** yang dapat digunakan kembali. Fungsi adalah fondasi dari pemrograman modern — tanpa fungsi, program Anda akan menjadi ribuan baris kode yang tidak terorganisir.
 
 ---
 
