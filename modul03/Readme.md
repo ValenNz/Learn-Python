@@ -7,9 +7,6 @@
 
 </div>
 
-Selamat datang di sesi praktikum ketiga! 🚀  
-Modul ini adalah **jantung dari pemrograman praktis**. Setelah di Modul 2 Anda belajar *cara* membuat perulangan, di modul ini Anda akan belajar *pola pikir* untuk mengisi perulangan tersebut dengan logika yang benar. Empat pola dasar yang akan Anda pelajari — **Akumulator, Pencacah, Penyaringan, dan Nilai Ekstrem** — akan Anda gunakan di hampir setiap program yang Anda tulis selanjutnya.
-
 ---
 
 ## 📑 Daftar Isi
